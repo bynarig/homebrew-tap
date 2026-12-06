@@ -5,8 +5,12 @@ Official Homebrew tap for **[Soundpad for Mac](https://soundpad.bynarig.stream/)
 ## Install
 
 ```bash
+brew tap bynarig/tap
+brew trust bynarig/tap
 brew install --cask bynarig/tap/soundpad
 ```
+
+> On older Homebrew versions without `brew trust`, simply run `brew install --cask bynarig/tap/soundpad`.
 
 Homebrew automatically verifies the official SHA-256 checksum of every release from [`bynarig/soundpad`](https://github.com/bynarig/soundpad/releases) and clears macOS's download quarantine flag so Soundpad opens without a false-positive warning.
 
